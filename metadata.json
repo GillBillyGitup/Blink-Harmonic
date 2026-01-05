@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Blink Harmonic , Blink Sync Control (M.Eye.Stro)",
+  "description": "An accessible musical interface that uses blink detection to control note progression and fermata, allowing anyone to lead a musical performance through simple eye movements.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
